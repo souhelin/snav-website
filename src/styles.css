@@ -483,7 +483,7 @@
       width: min(520px, calc(100% - 28px));
       padding: 9px;
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 5px;
       border: 1px solid var(--border);
       border-radius: 28px;
